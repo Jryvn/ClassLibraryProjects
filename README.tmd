@@ -1,0 +1,3 @@
+This week, you will have one deliverable - the final results of following along with Tutorial: Create a .NET console application using Visual Studio Code. Having this on GitHub will give you something to look back at when you are working on setting up testing for your own applications.
+
+Updated Instructions: Students should be submitting the ClassLibraryProjects solution created in Tutorial: Create a .NET console application using Visual Studio Code. The contents of this should be one solution file called ClassLibraryProjects that holds a class library called StringLibrary and a xUnit test project called StringLibraryTest.
